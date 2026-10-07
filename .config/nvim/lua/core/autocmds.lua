@@ -9,3 +9,13 @@ vim.api.nvim_create_autocmd("TextYankPost", {
     vim.hl.on_yank()
   end,
 })
+
+-- check for outside changes when returning to nvim or switching buffers
+vim.api.nvim_create_autocmd({ "FocusGained", "BufEnter" }, {
+  group = augroup,
+  callback = function()
+    if vim.fn.mode() ~= "c" then
+      vim.cmd("checktime")
+    end
+  end,
+})

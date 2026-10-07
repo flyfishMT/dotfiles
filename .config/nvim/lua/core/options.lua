@@ -31,3 +31,6 @@ opt.smartcase = true
 opt.signcolumn = "yes"
 opt.cursorline = true
 opt.scrolloff = 8
+
+-- Reload files changed outside nvim (e.g. by Claude in another pane)
+opt.autoread = true

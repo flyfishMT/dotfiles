@@ -1,4 +1,4 @@
-ZSH_THEME="dracula"
+# ZSH_THEME="dracula"
 plugins=(
   zsh-completions
   zsh-autosuggestions
