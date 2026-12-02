@@ -8,3 +8,7 @@
 # Optional: block common secret filenames if you ever add from $HOME
 .env
 .env.*
+# Claude Code: track only hand-written config, never state/auth
+.claude.json
+.claude/settings.local.json
+.claude/skills/synced/
