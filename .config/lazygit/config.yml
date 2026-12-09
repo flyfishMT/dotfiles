@@ -1,0 +1,30 @@
+# lazygit config — https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md
+# Found via LG_CONFIG_FILE (set in ~/.config/zsh/profile.zsh); macOS would
+# otherwise look in ~/Library/Application Support/lazygit.
+
+gui:
+  nerdFontsVersion: "3"
+  showBottomLine: true
+  # Dracula palette to match tmux/nvim/zsh
+  theme:
+    activeBorderColor: ["#bd93f9", bold]
+    inactiveBorderColor: ["#6272a4"]
+    searchingActiveBorderColor: ["#ff79c6", bold]
+    optionsTextColor: ["#8be9fd"]
+    selectedLineBgColor: ["#44475a"]
+    inactiveViewSelectedLineBgColor: [bold]
+    cherryPickedCommitFgColor: ["#8be9fd"]
+    cherryPickedCommitBgColor: ["#44475a"]
+    markedBaseCommitFgColor: ["#8be9fd"]
+    markedBaseCommitBgColor: ["#f1fa8c"]
+    unstagedChangesColor: ["#ff5555"]
+    defaultFgColor: ["#f8f8f2"]
+
+git:
+  # don't prompt for every fetch; still fetches in background
+  autoFetch: true
+
+os:
+  # "e" on a file: inside nvim (lazygit.nvim float) it opens in the parent
+  # nvim instance; outside nvim it launches a fresh nvim
+  editPreset: "nvim-remote"

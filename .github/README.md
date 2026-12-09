@@ -39,4 +39,5 @@ Install
 - [OMZ](https://github.com/ohmyzsh/ohmyzsh)
 - [ripgrep](https://github.com/BurntSushi/ripgrep#installation)
 - [fzf](https://github.com/junegunn/fzf#using-git)
+- [lazygit](https://github.com/jesseduffield/lazygit) — `brew install lazygit`
 
